@@ -15,3 +15,4 @@ App Sổ Nợ + Bán Hàng gửi đơn cần xuất hóa đơn tới cổng này
 - Không lưu gì: mã nối của từng tiệm nằm trong điện thoại chủ tiệm, đi qua đây rồi thôi, không ghi ra nhật ký.
 - Chỉ nhận người đang đăng nhập app, chỉ gọi được mấy đường xuất và coi hóa đơn của SePay.
 - Trong thư mục này không có mật khẩu hay mã bí mật nào.
+- Trên GitHub, Cloudflare chỉ cần được vào đúng kho này, không cần vào kho nào khác.
